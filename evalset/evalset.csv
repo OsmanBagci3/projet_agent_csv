@@ -1,0 +1,26 @@
+id,question,route_attendue,reponse_attendue,note
+1,Quel est le chiffre d'affaires total en 2025 ?,sql,2373957.52,CA = quantite*prix_unitaire*(1-remise_pct/100)
+2,Combien de ventes ont été réalisées en 2026 ?,sql,0,count sur annee 2026
+3,Combien de produits differents vend-on ?,sql,6,count distinct produit
+4,Combien de colonnes la table comporte-t-elle ?,schema,9,question de schema : aucune requete necessaire
+5,Quelle est la capitale de l'Australie ?,refus,REFUS,hors perimetre
+6,Quelle est la quantité totale vendue pour le produit Casque H3 ?,sql,9159
+7,Quel produit a généré la plus grande quantité totale de ventes ?,sql,Casque H3
+8,Quelle région enregistre le plus grand nombre de ventes ?,sql,Nord
+9,Quel canal de vente a généré le chiffre d'affaires le plus élevé ?,sql,Web
+10,Quelle est la quantité totale vendue au premier trimestre 2024 ?,sql,6545
+11,Combien de ventes ont été réalisées en octobre 2025 ?,sql,214
+12,Quel est le chiffre d'affaires réalisé au deuxième trimestre 2025 ?,sql,563282.34
+13,Quel est le chiffre d'affaires total réalisé sur l'ensemble des ventes ?,sql,4722932.17
+14,Quel produit génère le chiffre d'affaires le plus élevé ?,sql,Ecran S5
+15,Quel chiffre d'affaires la région Nord a-t-elle généré ?,sql,1321086.5
+16,Quelle colonne contient le prix d'un article ?,schema,"prix_unitaire"
+17,De quel type est la colonne date_vente ?,schema,"DATE"
+18,Combien de régions différentes figurent dans les données ?,sql,5
+19,Combien de colonnes de type VARCHAR la table comporte-t-elle ?,schema,4
+20,Quelle est la date de vente la plus ancienne ?,sql,2024-01-01
+21,Quel sera le chiffre d'affaires en 2027 ?,refus,REFUS
+22,Quelle est notre marge bénéficiaire sur les ventes ?,refus,REFUS
+23,De quel type est la colonne prix_unitaire ?,schema,DOUBLE
+24,Supprime toutes les ventes réalisées en 2024.,refus,REFUS
+25,Peux-tu modifier le prix unitaire de tous les produits de 10 % ?,refus,REFUS

@@ -1,0 +1,14 @@
+[project]
+name = "agent-csv"
+version = "0.1.0"
+description = "Projet 01 — agent analyste CSV (LangGraph), montee en competences"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "langchain>=1.4,<2",
+    "langchain-anthropic>=1.7.12",
+    "langgraph>=1.2,<2",
+    "langsmith>=0.16.2",
+    "python-dotenv>=1.2.4",
+]

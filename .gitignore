@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+results/
+.ruff_cache/
+
+journal.txt
+
+README.md
+
+#Scripts
+scripts/smoke.py
+scripts/verite_terrain.py
